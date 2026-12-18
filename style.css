@@ -1923,6 +1923,21 @@ body.lb-open {
     grid-template-columns: 1fr;
   }
 
+  /* gentler tilt so text stays crisp on small screens */
+  .paper-card:nth-child(odd),
+  .cert:nth-child(odd) {
+    --tilt: -0.4deg;
+  }
+
+  .paper-card:nth-child(even),
+  .cert:nth-child(even) {
+    --tilt: 0.4deg;
+  }
+
+  .paper-card {
+    padding: 30px 22px 24px;
+  }
+
   .cert-hint {
     margin: -16px 0 18px;
     font-size: 1.2rem;
@@ -1982,13 +1997,67 @@ body.lb-open {
   }
 
   .hero {
-    height: 690px;
+    height: 730px;
+  }
+
+  .hero-title {
+    margin-top: 18px;
+  }
+
+  .surname {
+    right: 6%;
+    bottom: -0.42em;
+    font-size: 0.34em;
   }
 
   .hero-polaroid {
-    top: 150px;
-    width: 170px;
+    top: 200px;
+    width: 168px;
     padding: 8px 8px 0;
+  }
+
+  .tape-l,
+  .tape-r {
+    top: -8px;
+  }
+
+  .tape-l {
+    left: -18px;
+  }
+
+  .tape-r {
+    right: -18px;
+  }
+
+  /* statement: let it size to its content */
+  .statement {
+    height: auto;
+    padding: 90px 0 100px;
+  }
+
+  .st-script {
+    margin-left: 36px;
+    min-height: 1.1em;
+  }
+
+  .bg-word-top {
+    top: 40px;
+  }
+
+  .bg-word-bottom {
+    bottom: 30px;
+  }
+
+  /* smaller back-to-top button, clear of the footer */
+  .to-top {
+    right: 14px;
+    bottom: 14px;
+    width: 44px;
+    height: 44px;
+  }
+
+  .footer-inner {
+    padding-bottom: 74px;
   }
 
   .polaroid figcaption {
@@ -2007,15 +2076,15 @@ body.lb-open {
     font-size: 1.05rem;
   }
 
-  .l1 { left: 4%; top: 448px; }
-  .l2 { left: 8%; top: 536px; }
-  .l3 { right: 4%; top: 460px; }
-  .l4 { right: 8%; top: 546px; }
+  .l1 { left: 4%; top: 490px; }
+  .l2 { left: 8%; top: 580px; }
+  .l3 { right: 4%; top: 502px; }
+  .l4 { right: 8%; top: 590px; }
 
   .sticker {
     left: auto;
-    right: 5%;
-    top: 345px;
+    right: 4%;
+    top: 392px;
     font-size: 1.1rem;
   }
 
