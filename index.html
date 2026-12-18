@@ -4,283 +4,500 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Sourav Prakash Portfolio</title>
-  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <meta name="description" content="Sourav Prakash: Analytics & Reporting Associate and Python Backend Developer working with SQL, ERP reports, dashboards and the Frappe framework.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Jost:wght@400;500;600&family=League+Spartan:wght@600;700;800&family=Patrick+Hand&family=Yellowtail&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-  <!-- NAVBAR -->
-  <nav class="navbar">
-    <div class="logo">Sourav Prakash</div>
-    <ul class="navbar-nav">
-      <li><a href="#home" class="active">Home</a></li>
-      <li><a href="#about">About</a></li>
-      <li><a href="#skills">Skills</a></li>
-      <li><a href="#projects">Projects</a></li>
-      <li><a href="#experience">Experience</a></li>
-      <li><a href="#education">Education</a></li>
-      <li><a href="#contact">Contact</a></li>
-    </ul>
-  </nav>
+  <div class="progress" id="progress" aria-hidden="true"></div>
+  <a href="#home" class="to-top" id="toTop" aria-label="Back to top"><i class="fa-solid fa-arrow-up"></i></a>
 
-  <!-- HERO -->
-  <section id="home" class="hero">
-    <div class="hero-glow"></div>
-    <div class="hero-inner">
-      <h1>Hello, I’m <span class="highlight">Sourav Prakash</span></h1>
-      <div class="typing-roles">
-        <span id="roleText">IT Project Coordinator</span>
-      </div>
-      <a href="#contact" class="glow-btn">Get in Touch</a>
+  <!-- TOP BAR -->
+  <header class="topbar" id="topbar">
+    <div class="topbar-inner">
+      <a href="#home" class="brand">Sourav Prakash</a>
+      <button class="nav-toggle" id="navToggle" aria-label="Open menu" aria-expanded="false">
+        <i class="fa-solid fa-bars"></i>
+      </button>
+      <nav>
+        <ul class="nav-links" id="navLinks">
+          <li><a href="#about">About</a></li>
+          <li><a href="#experience">Experience</a></li>
+          <li><a href="#work">Work</a></li>
+          <li><a href="#education">Education</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
     </div>
-  </section>
+  </header>
 
-  <!-- ABOUT -->
-  <section id="about" class="section">
-    <h2>About Me</h2>
-    <div class="about-card">
-      <div class="about-left">
-        <div class="profile-frame">
-          <img src="./img/pic.jpg" alt="Sourav Prakash" class="profile-img">
+  <main>
+
+    <!-- HERO -->
+    <section id="home" class="hero">
+      <h1 class="hero-title" aria-label="Sourav Prakash">
+        <span>S</span><span>O</span><span>U</span><span>R</span><span>A</span><span>V</span>
+        <em class="surname" aria-hidden="true">Prakash</em>
+      </h1>
+
+      <p class="hi-note" aria-hidden="true">
+        Hi, I'm
+        <svg viewBox="0 0 120 70"><path d="M6 10 C40 4 70 20 84 44 M70 40 L86 47 L88 30" /></svg>
+      </p>
+
+      <svg class="spark s1" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1 L14 10 L23 12 L14 14 L12 23 L10 14 L1 12 L10 10 Z" /></svg>
+      <svg class="spark s2" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1 L14 10 L23 12 L14 14 L12 23 L10 14 L1 12 L10 10 Z" /></svg>
+      <svg class="spark s3" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1 L14 10 L23 12 L14 14 L12 23 L10 14 L1 12 L10 10 Z" /></svg>
+
+      <!-- red thread linking the labels -->
+      <svg class="thread" viewBox="0 0 1440 900" preserveAspectRatio="none" aria-hidden="true">
+        <path pathLength="1" d="M0,360 C86,414 173,450 245,513 C302,567 130,630 202,702 C259,774 374,738 432,720 C576,666 634,810 720,774 C806,738 864,630 950,594 C1037,558 1123,504 1181,522 C1267,549 1152,648 1238,711 C1296,756 1382,666 1440,630" />
+      </svg>
+
+      <figure class="polaroid hero-polaroid">
+        <span class="tape tape-l"></span>
+        <span class="tape tape-r"></span>
+        <img src="./img/profile-new.jpg" alt="Portrait of Sourav Prakash">
+        <figcaption>Sourav Prakash</figcaption>
+      </figure>
+
+      <span class="paper-label l1">SQL &amp;<br>REPORTING</span>
+      <span class="paper-label l2">ERP &amp;<br>DASHBOARDS<span class="tape mini"></span></span>
+      <span class="paper-label l3">PYTHON<br>BACKEND</span>
+      <span class="paper-label l4">DATA<br>VALIDATION<span class="tape mini"></span></span>
+      <span class="sticker">DATA</span>
+
+      <!-- doodles -->
+      <svg class="doodle d-chart" viewBox="0 0 60 50" aria-hidden="true">
+        <path d="M5 45 L55 45 M5 45 L5 5" />
+        <path d="M14 44 L14 30 M24 44 L24 20 M34 44 L34 26 M44 44 L44 12" stroke-width="5" />
+        <path d="M12 26 L24 15 L34 21 L48 6" />
+      </svg>
+      <svg class="doodle d-smile" viewBox="0 0 40 40" aria-hidden="true">
+        <path d="M8 8 Q10 4 12 8 M26 8 Q28 4 30 8 M8 20 Q19 34 32 20" />
+      </svg>
+      <svg class="doodle d-loop" viewBox="0 0 60 40" aria-hidden="true">
+        <path d="M4 30 C14 4 30 4 26 20 C22 34 10 24 22 14 C34 4 46 24 56 10" />
+      </svg>
+      <div class="note-paper" aria-hidden="true">
+        <span></span><span></span><span></span><span></span>
+      </div>
+
+      <p class="hero-tagline">
+        Turning business data into <span class="mark">clear, reliable insight<svg viewBox="0 0 300 20" preserveAspectRatio="none" aria-hidden="true"><path pathLength="1" d="M3 12 C60 4 120 16 180 9 C230 4 270 13 297 7" /></svg></span>
+      </p>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="section">
+      <div class="container">
+        <h2 class="bar reveal">About Me</h2>
+        <div class="about-grid">
+          <figure class="sticker-photo reveal">
+            <span class="tape tape-c"></span>
+            <img src="./img/profile-new.jpg" alt="Sourav Prakash">
+            <span class="me-note" aria-hidden="true">
+              <svg viewBox="0 0 90 60"><path d="M84 54 C70 50 40 40 22 10 M10 22 L20 6 L34 16" /></svg>
+              that's me!
+            </span>
+          </figure>
+          <div class="about-text reveal">
+            <p class="hi">Hi, I'm</p>
+            <p class="script-aka">open to new roles</p>
+            <h3 class="name">Sourav Prakash</h3>
+            <p class="roles">Analytics &amp; Reporting Associate | Python Backend Developer</p>
+            <p>I have hands-on experience in data validation, reporting, dashboards and documentation. I work with SQL and MySQL data, build ERP reports and dashboards, and follow standard processes and quality checks.</p>
+            <p>I'm skilled in MS Office (Excel, Word, PowerPoint), debugging and problem-solving, and in turning business requirements into clear, accurate outputs. I use AI tools such as Claude and GitHub Copilot to speed up documentation and analysis, and I'm keen to grow within a collaborative reporting team.</p>
+            <ul class="tool-tiles" aria-label="Main tools">
+              <li class="t-ex" title="Microsoft Excel">Ex<small>Excel</small></li>
+              <li class="t-bi" title="Power BI">Bi<small>Power BI</small></li>
+              <li class="t-sq" title="SQL &amp; MySQL">Sq<small>SQL</small></li>
+              <li class="t-py" title="Python">Py<small>Python</small></li>
+              <li class="t-dj" title="Django">Dj<small>Django</small></li>
+              <li class="t-fr" title="Frappe &amp; ERPNext">Fr<small>Frappe</small></li>
+            </ul>
+          </div>
         </div>
       </div>
-      <div class="about-right">
-        <p>Proactive BCA graduate with experience in IT support, system administration, and full-stack web development using Python, Django, React, and MySQL. Skilled in troubleshooting, workflow coordination, and office management. Passionate about creating elegant web solutions and learning new technologies.</p>
-        <p>Proven track record of delivering projects on time while maintaining quality standards. Adept at coordinating cross-functional teams and streamlining workflows to improve efficiency.</p>
-        <div class="about-cta">
-          <a href="#contact" class="outline-btn">Contact Me</a>
+    </section>
+
+    <!-- STATEMENT -->
+    <section class="statement" aria-label="Personal statement">
+      <div class="bg-word bg-word-top" data-speed="-0.15" aria-hidden="true">DATA</div>
+      <div class="bg-word bg-word-bottom" data-speed="0.12" aria-hidden="true">INSIGHT</div>
+      <div class="container statement-inner reveal">
+        <p class="st-big">Turning data</p>
+        <p class="st-mid">into reports that are</p>
+        <p class="st-script"><span id="stWord" class="st-word">Accurate</span></p>
+      </div>
+    </section>
+
+    <!-- EXPERIENCE -->
+    <section id="experience" class="section">
+      <div class="container">
+        <h2 class="dot-head reveal">My Experience</h2>
+        <div class="jobs">
+          <article class="paper-card job reveal">
+            <span class="tape tape-c"></span>
+            <span class="rubber" aria-hidden="true">Current</span>
+            <span class="stamp">Dec 2025 – Present</span>
+            <h3>Python Backend Developer</h3>
+            <p class="org">Madathil Marketing Company Pvt. Ltd.</p>
+            <ul>
+              <li>Built ERP reports, dashboards, custom modules and workflows on the Frappe framework using Python and JavaScript, translating business requirements into clear, accurate outputs.</li>
+              <li>Applied data validation and quality checks to keep business records accurate and consistent; worked with SQL data and data migration.</li>
+              <li>Automated approval workflows and business processes and integrated third-party services, reducing manual effort and improving consistency.</li>
+              <li>Troubleshot and fixed issues, optimized performance, and managed user permissions and cloud-hosted deployments for the ERP system.</li>
+            </ul>
+          </article>
+          <article class="paper-card job reveal">
+            <span class="tape tape-c"></span>
+            <span class="stamp">Jun 2023 – Mar 2024</span>
+            <h3>Python Full Stack Development Intern</h3>
+            <p class="org">One Team Solutions EdTech Pvt. Ltd., Kochi</p>
+            <ul>
+              <li>Built Django web applications with HTML, CSS and MySQL, designing database tables and queries for efficient data retrieval.</li>
+              <li>Added data validation and input handling for accuracy and security; tested, debugged and optimized features with the team.</li>
+            </ul>
+          </article>
+        </div>
+
+        <h2 class="dot-head reveal" id="skills">Core Expertise</h2>
+        <div class="expertise">
+          <div class="exp-col reveal">
+            <h3>Reporting &amp; Data</h3>
+            <ul>
+              <li>MS Excel, Word &amp; PowerPoint</li>
+              <li>Power BI</li>
+              <li>SQL &amp; MySQL</li>
+              <li>ERP reports</li>
+              <li>Data validation</li>
+            </ul>
+          </div>
+          <div class="exp-col reveal">
+            <h3>Technical</h3>
+            <ul>
+              <li>Python, JavaScript, HTML5, CSS3</li>
+              <li>Django, REST APIs, FastAPI</li>
+              <li>Frappe Framework &amp; ERPNext</li>
+              <li>Third-party integration</li>
+              <li>Role-based access control</li>
+              <li>React (basic), Bootstrap, OOP</li>
+            </ul>
+          </div>
+          <div class="exp-col reveal">
+            <h3>Process &amp; Quality</h3>
+            <ul>
+              <li>Documentation</li>
+              <li>Testing &amp; debugging</li>
+              <li>Quality checks</li>
+              <li>SDLC</li>
+              <li>Attention to detail</li>
+              <li>Problem-solving</li>
+            </ul>
+          </div>
+          <div class="exp-col reveal">
+            <h3>Tools &amp; Practices</h3>
+            <ul>
+              <li>Git, GitHub, Postman, VS Code</li>
+              <li>CI/CD (GitHub Actions)</li>
+              <li>AI-assisted development</li>
+              <li>GitHub Copilot, Claude, Cursor AI</li>
+              <li>Cloud deployment</li>
+            </ul>
+          </div>
         </div>
       </div>
-    </div>
-  </section>
+    </section>
 
-  <!-- SKILLS -->
-  <!-- SKILLS -->
-<section class="section" id="skills">
-  <h2>Skills</h2>
-  <div class="skills-grid">
-
-    <div class="skill-card">
-      <div class="skill-icon"><i class="fa-brands fa-python"></i></div>
-      <div class="skill-name">Python & Django</div>
-      <div class="skill-bar"><div class="skill-fill" style="width: 90%;"></div></div>
-      <div class="skill-percent"></div>
-    </div>
-    <div class="skill-card">
-      <div class="skill-icon"><i class="fa-brands fa-html5"></i></div>
-      <div class="skill-name">HTML</div>
-      <div class="skill-bar"><div class="skill-fill" style="width: 85%;"></div></div>
-      <div class="skill-percent"></div>
-    </div>
-    <div class="skill-card">
-      <div class="skill-icon"><i class="fa-brands fa-css3-alt"></i></div>
-      <div class="skill-name">CSS</div>
-      <div class="skill-bar"><div class="skill-fill" style="width: 80%;"></div></div>
-      <div class="skill-percent"></div>
-    </div>
-    <div class="skill-card">
-      <div class="skill-icon"><i class="fa-brands fa-js-square"></i></div>
-      <div class="skill-name">JavaScript</div>
-      <div class="skill-bar"><div class="skill-fill" style="width: 75%;"></div></div>
-      <div class="skill-percent"></div>
-    </div>
-    <div class="skill-card">
-      <div class="skill-icon"><i class="fa-solid fa-file-lines"></i></div>
-      <div class="skill-name">MS Office</div>
-      <div class="skill-bar"><div class="skill-fill" style="width: 90%;"></div></div>
-      <div class="skill-percent"></div>
-    </div>
-    <div class="skill-card">
-      <div class="skill-icon"><i class="fa-brands fa-git-alt"></i></div>
-      <div class="skill-name">MySQL</div>
-      <div class="skill-bar"><div class="skill-fill" style="width: 85%;"></div></div>
-      <div class="skill-percent"></div>
-    </div>
-    <div class="skill-card">
-      <div class="skill-icon"><i class="fa-solid fa-file-lines"></i></div>
-      <div class="skill-name">React</div>
-      <div class="skill-bar"><div class="skill-fill" style="width: 20%;"></div></div>
-      <div class="skill-percent"></div>
-    </div>
-    <div class="skill-card">
-      <div class="skill-icon"><i class="fa-brands fa-git-alt"></i></div>
-      <div class="skill-name">Git</div>
-      <div class="skill-bar"><div class="skill-fill" style="width: 85%;"></div></div>
-      <div class="skill-percent"></div>
-    </div>
-    <div class="skill-card">
-      <div class="skill-icon"><i class="fa-solid fa-cubes"></i></div>
-      <div class="skill-name">Bootstrap</div>
-      <div class="skill-bar"><div class="skill-fill" style="width: 85%;"></div></div>
-      <div class="skill-percent"></div>
-    </div>
-  </div>
-</section>
-
-  <!-- PROJECTS -->
-<section id="projects" class="section">
-  <h2>Projects</h2>
-  <div class="projects-grid">
-    <div class="project-card">
-      <h4>Online Job Portal</h4>
-      <p>Developed a fully-functional job portal connecting job seekers and employers.</p>
-      <p>Implemented user authentication and role-based dashboards.</p>
-      <p>Job posting, searching, and application tracking features.</p>
-      <p>Optimized database queries in MySQL for faster search and filtering.</p>
-      <p>Responsive design using Bootstrap for mobile and desktop users.</p>
-      <div class="project-tags">
-        <span class="tag">Django</span>
-        <span class="tag">Bootstrap</span>
-        <span class="tag">MySQL</span>
+    <!-- WORK -->
+    <section id="work" class="section work">
+      <div class="work-head">
+        <div class="bg-word" data-speed="-0.12" aria-hidden="true">MY WORK</div>
+        <h2 class="work-title reveal">My Work</h2>
+        <p class="work-sub reveal">Selected Projects</p>
       </div>
-    </div>
-<div class="project-card">
-  <h4>Gym Management System</h4>
 
-  <p>
-    A full-stack web application developed using Django to manage gym operations 
-    including memberships, trainers, attendance, and billing.
-  </p>
+      <div class="container">
+        <ul class="work-cats reveal">
+          <li><a href="#cat-erp">ERP &amp; Data</a></li>
+          <li><a href="#cat-web">Web Applications</a></li>
+          <li><a href="#cat-ai">AI &amp; Computer Vision</a></li>
+        </ul>
 
-  <ul>
-    <li>Managed memberships, trainers, and class schedules</li>
-    <li>Automated billing and attendance tracking</li>
-    <li>Admin dashboard for monitoring gym performance</li>
-    <li>Notification system for members and trainers</li>
-  </ul>
+        <!-- ERP & DATA -->
+        <h3 class="bar bar-sm reveal" id="cat-erp">ERP &amp; Data</h3>
+        <div class="projects">
+          <article class="paper-card project reveal">
+            <span class="tape tape-c"></span>
+            <span class="num" aria-hidden="true">01</span>
+            <h4>ERP Business Process Automation</h4>
+            <p>Automated approval workflows, notifications and data validation on the Frappe framework.</p>
+            <ul>
+              <li>Covered inventory, HR and CRM modules</li>
+              <li>Built analytics dashboards and ERP reports</li>
+              <li>Quality checks for consistent business records</li>
+            </ul>
+            <div class="stamps"><span>Python</span><span>Frappe</span><span>ERPNext</span></div>
+          </article>
 
-  <p><strong>Tech Stack:</strong> Python, Django, MySQL</p>
+          <article class="paper-card project reveal">
+            <span class="tape tape-c"></span>
+            <span class="num" aria-hidden="true">02</span>
+            <h4>Task Management System</h4>
+            <p>A Django app for creating projects, assigning tasks and tracking progress, with a REST API and an admin dashboard.</p>
+            <ul>
+              <li>Analytics per employee: overdue work, completion and on-time rates</li>
+              <li>Role-based permissions for managers, owners and assignees</li>
+              <li>Due-date alert tickets with email and WhatsApp notifications</li>
+              <li>PDF and Excel file uploads on tasks</li>
+            </ul>
+            <div class="stamps"><span>Python</span><span>Django</span><span>MySQL</span><span>REST API</span></div>
+            <a class="code-link" href="https://github.com/sourav2291/Task-Management" target="_blank" rel="noopener"><i class="fa-brands fa-github"></i> View code</a>
+          </article>
 
-  <div class="project-tags">
-    <span class="tag">Python</span>
-    <span class="tag">Django</span>
-    <span class="tag">MySQL</span>
-  </div>
+          <article class="paper-card project reveal">
+            <span class="tape tape-c"></span>
+            <span class="num" aria-hidden="true">03</span>
+            <h4>ERPNext Mobile App</h4>
+            <p>A Flutter mobile app connected to a Frappe ERPNext backend through REST APIs.</p>
+            <ul>
+              <li>Customers, leads, franchises and quotations</li>
+              <li>Sales orders, products and payments</li>
+              <li>Leave applications and day-to-day business operations</li>
+            </ul>
+            <div class="stamps"><span>Flutter</span><span>Dart</span><span>ERPNext</span><span>REST APIs</span></div>
+            <a class="code-link" href="https://github.com/sourav2291/Flutter-Project-" target="_blank" rel="noopener"><i class="fa-brands fa-github"></i> View code</a>
+          </article>
+        </div>
 
-  <!-- Buttons -->
-  <div style="margin-top:12px;">
-  <a href="https://github.com/sourav2291/gym-management"
-     target="_blank"
-     title="View on GitHub"
-     style="color:#64DFDF; font-size:26px;">
-    <i class="fa-brands fa-github"></i>
-  </a>
-  </div>
-</div>
-   
- 
+        <!-- WEB APPLICATIONS -->
+        <h3 class="bar bar-sm reveal" id="cat-web">Web Applications</h3>
+        <div class="projects">
+          <article class="paper-card project reveal">
+            <span class="tape tape-c"></span>
+            <span class="num" aria-hidden="true">04</span>
+            <h4>Gym Management System</h4>
+            <p>A web application built with Django to manage gym operations: members, trainers, attendance and billing.</p>
+            <ul>
+              <li>Memberships, trainers and class schedules</li>
+              <li>Automated billing and attendance tracking</li>
+              <li>Admin dashboard and member notifications</li>
+              <li>Authentication and role-based access control</li>
+              <li>Database schema design and query optimization</li>
+            </ul>
+            <div class="stamps"><span>Python</span><span>Django</span><span>MySQL</span></div>
+            <a class="code-link" href="https://github.com/sourav2291/Gym-Management" target="_blank" rel="noopener"><i class="fa-brands fa-github"></i> View code</a>
+          </article>
 
-  <div class="project-card">
-  <h4>Attention Sensor</h4>
-  <p>
-    Developed an AI-based attention monitoring system using Python and OpenCV
-    to detect user focus through face and eye tracking.
-  </p>
-  <p>
-    Implemented real-time webcam analysis and alert mechanisms to identify
-    inattentive behavior.
-  </p>
-  <p>
-    Useful for online learning, exams, and productivity monitoring.
-  </p>
+          <article class="paper-card project reveal">
+            <span class="tape tape-c"></span>
+            <span class="num" aria-hidden="true">05</span>
+            <h4>Online Job Portal</h4>
+            <p>A job portal connecting job seekers and employers.</p>
+            <ul>
+              <li>User authentication and role-based dashboards</li>
+              <li>Job posting, search and application tracking</li>
+              <li>Optimized MySQL queries for fast filtering</li>
+              <li>Responsive design for mobile and desktop</li>
+            </ul>
+            <div class="stamps"><span>Django</span><span>Bootstrap</span><span>MySQL</span></div>
+          </article>
+        </div>
 
-  <div class="project-tags">
-    <span class="tag">Python</span>
-    <span class="tag">OpenCV</span>
-    <span class="tag">Computer Vision</span>
-  </div>
-<div style="margin-top:12px;">
-  <a href="https://github.com/sourav2291/Attension-sensor"
-     target="_blank"
-     title="View on GitHub"
-     style="color:#64DFDF; font-size:26px;">
-    <i class="fa-brands fa-github"></i>
-  </a>
-</div>
+        <!-- AI & COMPUTER VISION -->
+        <h3 class="bar bar-sm reveal" id="cat-ai">AI &amp; Computer Vision</h3>
+        <div class="projects">
+          <article class="paper-card project reveal">
+            <span class="tape tape-c"></span>
+            <span class="num" aria-hidden="true">06</span>
+            <h4>Attention Sensor</h4>
+            <p>A real-time system that analyzes video streams to detect face and eye focus and raise alerts for inattention.</p>
+            <ul>
+              <li>Real-time webcam analysis with OpenCV</li>
+              <li>Face and eye tracking with alerts</li>
+              <li>Useful for online learning, exams and productivity</li>
+            </ul>
+            <div class="stamps"><span>Python</span><span>OpenCV</span><span>Computer Vision</span></div>
+            <a class="code-link" href="https://github.com/sourav2291/Attension-sensor" target="_blank" rel="noopener"><i class="fa-brands fa-github"></i> View code</a>
+          </article>
 
-</div>
-</section>
-
-
-
- <!-- EXPERIENCE -->
-<section class="section" id="experience">
-  <h2>Experience</h2>
-  <div class="experience-grid">
-    <div class="experience-card">
-      <h5>IT Project Coordinator</h5>
-      <p>Strokx Technologies </p>
-      <p>• Managed project timelines and coordinated teams.</p>
-      <p>• Communicated with clients for smooth project delivery.</p>
-      <p>• Handled documentation and reporting efficiently.</p>
-    </div>
-    <div class="experience-card">
-      <h5>Intern - Python Developer</h5>
-      <p>One Team Solution </p>
-      <p>• Developed small web applications using Python.</p>
-      <p>• Assisted in database management and bug fixing.</p>
-    </div>
-  </div>
-</section>
-
-
-  <!-- EDUCATION -->
-<section id="education" class="section">
-  <h2>Education</h2>
-  <div class="education-grid">
-    <div class="edu-card">
-      <h4>Bachelor of Computer Applications (BCA)</h4>
-      <p>Kerala University</p>
-      <p>Completed undergraduate program in Computer Applications.</p>
-    </div>
-    <div class="edu-card">
-      <h4>Master of Computer Applications (MCA)</h4>
-      <p>Jain University (Online)</p>
-      <p>Currently pursuing MCA in online mode.</p>
-    </div>
-  </div>
-</section>
-
-  <!-- CONTACT -->
-  <section id="contact" class="section">
-    <h2>Contact Me</h2>
-    <div class="contact-container">
-      <div class="contact-box">
-        <h3>Get in Touch</h3>
-        <p>Phone: +971 528683173</p>
-        <p>Email: mail.souravprakash@gmail.com</p>
-        <p>LinkedIn: <a href="http://linkedin.com/in/i-m-souravprakash" target="_blank">linkedin.com/in/i-m-souravprakash</a></p>
+          <article class="paper-card project reveal">
+            <span class="tape tape-c"></span>
+            <span class="num" aria-hidden="true">07</span>
+            <h4>Document Scanner (OCR)</h4>
+            <p>A Django web app that extracts text from uploaded images and PDF documents.</p>
+            <ul>
+              <li>Upload images or multi-page PDFs</li>
+              <li>Converts PDF pages to images and reads them with Tesseract OCR</li>
+              <li>Shows the extracted text page by page</li>
+            </ul>
+            <div class="stamps"><span>Python</span><span>Django</span><span>Tesseract OCR</span></div>
+            <a class="code-link" href="https://github.com/sourav2291/document-scanner" target="_blank" rel="noopener"><i class="fa-brands fa-github"></i> View code</a>
+          </article>
+        </div>
       </div>
-      <div class="contact-box contact-form">
-        <form>
-          <input type="text" placeholder="Your Name">
-          <input type="email" placeholder="Your Email">
-          <textarea placeholder="Your Message"></textarea>
-          <button type="submit">Send Message</button>
-        </form>
+    </section>
+
+    <!-- EDUCATION -->
+    <section id="education" class="section">
+      <div class="container">
+        <h2 class="bar reveal">Education &amp; Certificates</h2>
+
+        <h3 class="dot-head dot-head-sm reveal">Degrees</h3>
+        <div class="edu-row edu-row-2">
+          <article class="paper-card edu reveal">
+            <span class="tape tape-c"></span>
+            <i class="fa-solid fa-graduation-cap edu-ico"></i>
+            <h4>Master of Computer Applications (MCA)</h4>
+            <p>Jain University · Online</p>
+            <span class="stamp stamp-red">Pursuing</span>
+          </article>
+          <article class="paper-card edu reveal">
+            <span class="tape tape-c"></span>
+            <i class="fa-solid fa-graduation-cap edu-ico"></i>
+            <h4>Bachelor of Computer Applications (BCA)</h4>
+            <p>College of Applied Sciences, Karthikappally</p>
+            <span class="stamp">Completed</span>
+          </article>
+        </div>
+
+        <div class="cert-head reveal">
+          <h3 class="dot-head dot-head-sm">Certificates</h3>
+          <p class="cert-hint" aria-hidden="true">click one to take a closer look
+            <svg viewBox="0 0 70 40"><path d="M4 8 C26 4 46 12 58 32 M46 30 L59 33 L62 20" /></svg>
+          </p>
+        </div>
+
+        <div class="pinboard">
+          <button class="cert reveal" type="button"
+            data-img="certificates/ey-technology-risk.jpg"
+            data-pdf="certificates/ey-technology-risk.pdf"
+            data-title="EY Technology Risk Virtual Job Simulation"
+            data-meta="EY · via Forage · 16 December 2026"
+            data-note="Technology risk basics, working with the business, probing questions and teamwork.">
+            <span class="pin" aria-hidden="true"></span>
+            <span class="cert-print"><img src="certificates/ey-technology-risk.jpg" alt="" loading="lazy"></span>
+            <span class="cert-cap">
+              <strong>EY Technology Risk Virtual Job Simulation</strong>
+              <em>EY · via Forage</em>
+            </span>
+            <span class="stamp stamp-red">Dec 2026</span>
+            <span class="zoom" aria-hidden="true"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
+          </button>
+
+          <button class="cert reveal" type="button"
+            data-img="certificates/alison-compliance-risk.jpg"
+            data-pdf="certificates/alison-compliance-risk.pdf"
+            data-verify="https://alison.com/verify/0fa295c870"
+            data-title="Introduction to Compliance and Risk Management"
+            data-meta="Alison · CPD certified · 15 December 2026">
+            <span class="pin" aria-hidden="true"></span>
+            <span class="cert-print"><img src="certificates/alison-compliance-risk.jpg" alt="" loading="lazy"></span>
+            <span class="cert-cap">
+              <strong>Introduction to Compliance and Risk Management</strong>
+              <em>Alison · CPD certified</em>
+            </span>
+            <span class="stamp stamp-red">Dec 2026</span>
+            <span class="zoom" aria-hidden="true"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
+          </button>
+
+          <button class="cert reveal" type="button"
+            data-img="certificates/claude-101.jpg"
+            data-pdf="certificates/claude-101.pdf"
+            data-title="Claude 101"
+            data-meta="Anthropic · AI certification · 2025">
+            <span class="pin" aria-hidden="true"></span>
+            <span class="cert-print"><img src="certificates/claude-101.jpg" alt="" loading="lazy"></span>
+            <span class="cert-cap">
+              <strong>Claude 101</strong>
+              <em>Anthropic · AI certification</em>
+            </span>
+            <span class="stamp">2025</span>
+            <span class="zoom" aria-hidden="true"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
+          </button>
+
+          <button class="cert reveal" type="button"
+            data-img="certificates/python-django.jpg"
+            data-pdf="certificates/python-django.pdf"
+            data-title="Full Stack Python &amp; Django"
+            data-meta="One Team Solutions EdTech Pvt. Ltd., Kochi · 6-month on-the-job training · 2023">
+            <span class="pin" aria-hidden="true"></span>
+            <span class="cert-print"><img src="certificates/python-django.jpg" alt="" loading="lazy"></span>
+            <span class="cert-cap">
+              <strong>Full Stack Python &amp; Django</strong>
+              <em>One Team Solutions EdTech Pvt. Ltd., Kochi</em>
+            </span>
+            <span class="stamp">2023</span>
+            <span class="zoom" aria-hidden="true"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
+          </button>
+        </div>
       </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="section contact">
+      <div class="bg-word" data-speed="0.12" aria-hidden="true">HELLO</div>
+      <svg class="spark c1" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1 L14 10 L23 12 L14 14 L12 23 L10 14 L1 12 L10 10 Z" /></svg>
+      <svg class="spark c2" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1 L14 10 L23 12 L14 14 L12 23 L10 14 L1 12 L10 10 Z" /></svg>
+      <svg class="spark c3" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1 L14 10 L23 12 L14 14 L12 23 L10 14 L1 12 L10 10 Z" /></svg>
+      <div class="container contact-inner">
+        <p class="contact-big reveal">Let's work</p>
+        <p class="contact-script reveal">together</p>
+        <p class="contact-lead reveal">I'm open to roles in analytics, reporting and Python development. The quickest way to reach me is by email.</p>
+        <div class="contact-labels">
+          <a class="paper-label c-label reveal" href="mailto:mail.souravprakash@gmail.com">
+            <i class="fa-solid fa-envelope"></i> mail.souravprakash@gmail.com
+          </a>
+          <a class="paper-label c-label reveal" href="tel:+917560942291">
+            <i class="fa-solid fa-phone"></i> +91 75609 42291
+          </a>
+          <a class="paper-label c-label reveal" href="https://linkedin.com/in/i-m-souravprakash" target="_blank" rel="noopener">
+            <i class="fa-brands fa-linkedin-in"></i> LinkedIn
+          </a>
+          <a class="paper-label c-label reveal" href="https://github.com/sourav2291" target="_blank" rel="noopener">
+            <i class="fa-brands fa-github"></i> GitHub
+          </a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Certificate viewer -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-labelledby="lbTitle" hidden>
+    <div class="lb-paper">
+      <span class="tape tape-l" aria-hidden="true"></span>
+      <span class="tape tape-r" aria-hidden="true"></span>
+      <button class="lb-close" id="lbClose" type="button" aria-label="Close"><i class="fa-solid fa-xmark"></i></button>
+      <img id="lbImg" src="" alt="">
+      <div class="lb-info">
+        <div>
+          <h3 id="lbTitle"></h3>
+          <p id="lbMeta"></p>
+          <p id="lbNote" class="lb-note"></p>
+        </div>
+        <div class="lb-actions">
+          <a id="lbPdf" class="code-link" href="#" target="_blank" rel="noopener"><i class="fa-solid fa-file-pdf"></i> Open PDF</a>
+          <a id="lbVerify" class="code-link lb-verify" href="#" target="_blank" rel="noopener"><i class="fa-solid fa-circle-check"></i> Verify</a>
+        </div>
+      </div>
+      <button class="lb-nav lb-prev" id="lbPrev" type="button" aria-label="Previous certificate"><i class="fa-solid fa-chevron-left"></i></button>
+      <button class="lb-nav lb-next" id="lbNext" type="button" aria-label="Next certificate"><i class="fa-solid fa-chevron-right"></i></button>
     </div>
-  </section>
+  </div>
 
-  <footer>
-
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p>© <span id="year"></span> Sourav Prakash</p>
+      <p>Analytics &amp; Reporting · Python Backend</p>
+    </div>
   </footer>
 
-  <script>
-    const roles = ["IT Project Coordinator", "Python & Django Developer", "Full-Stack Developer", "Web Designer", "Tech Enthusiast"];
-    let index = 0;
-    const roleText = document.getElementById("roleText");
-    function changeRole() {
-      roleText.style.opacity = 0;
-      setTimeout(() => {
-        roleText.textContent = roles[index];
-        roleText.style.opacity = 1;
-        index = (index + 1) % roles.length;
-      }, 400);
-    }
-    setInterval(changeRole, 2000);
-  </script>
-
+  <script src="script.js"></script>
 </body>
 </html>
